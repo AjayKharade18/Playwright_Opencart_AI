@@ -14,7 +14,7 @@
 import { test, expect } from '../../fixtures/pageFixtures';
 import { RandomDataUtil } from '../../utils/dataGenerator';
 
-test('User registration test @master @sanity @regression', async ({
+test('User registration test @master @sanity @regression @web', async ({
     homePage,
     registrationPage,
     myAccountPage,

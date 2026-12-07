@@ -1,7 +1,7 @@
 /**
  * Test Case: Cart CRUD Workflow
  *
- * Tags: @master @end-to-end @regression @api
+ * Tags: @master @regression @api
  *
  * Steps:
  * 1) Create cart using CREATE_CART and extract ID
@@ -30,7 +30,7 @@ test.describe('End-to-End API CRUD Workflows', () => {
     const BASE_URL = process.env.API_BASE_URL || Routes.BASE_URL;
     const USER_ID = Number(process.env.USER_ID ?? 1);
 
-    test('E2E - Cart CRUD Workflow @master @end-to-end @regression @api', async ({ request }) => {
+    test('E2E - Cart CRUD Workflow @master @regression @api', async ({ request }) => {
         const createPayload = RandomDataUtil.generateCartPayload(USER_ID);
         let createdCartId = 0;
         let initialQuantity = 0;

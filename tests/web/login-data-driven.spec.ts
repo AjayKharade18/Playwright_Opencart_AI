@@ -23,7 +23,7 @@ const loginDataPath = 'testdata/opencart_logindata.csv';
 const loginDatasets = DataProvider.readCsv(loginDataPath) as LoginTestData[];
 
 for (const data of loginDatasets) {
-    test(`Login data-driven test: ${data.testName} @master @datadriven @regression`, async ({
+    test(`Login data-driven test: ${data.testName} @master @datadriven @regression @web`, async ({
         homePage,
         loginPage,
         myAccountPage,

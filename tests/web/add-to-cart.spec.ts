@@ -14,7 +14,7 @@
 import { test, expect } from '../../fixtures/pageFixtures';
 import { Helper } from '../../utils/helper';
 
-test('Add product to cart test @master @sanity @regression', async ({
+test('Add product to cart test @master @sanity @regression @web', async ({
     homePage,
     searchResultsPage,
     productPage,

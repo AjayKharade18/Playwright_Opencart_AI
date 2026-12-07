@@ -1,7 +1,7 @@
 /**
  * Test Case: User CRUD Workflow
  *
- * Tags: @master @end-to-end @regression @api
+ * Tags: @master @regression @api
  *
  * Steps:
  * 1) Create user using CREATE_USER and extract ID
@@ -44,7 +44,7 @@ interface UpdatedUserResponse {
 test.describe('End-to-End API CRUD Workflows', () => {
     const BASE_URL = process.env.API_BASE_URL || Routes.BASE_URL;
 
-    test('E2E - User CRUD Workflow @master @end-to-end @regression @api', async ({ request }) => {
+    test('E2E - User CRUD Workflow @master @regression @api', async ({ request }) => {
         const createPayload = RandomDataUtil.generateUserPayload();
         const updatePayload = RandomDataUtil.generateUserUpdatePayload();
         let createdUserId = 0;

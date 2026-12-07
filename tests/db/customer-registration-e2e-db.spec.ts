@@ -1,7 +1,7 @@
 /**
  * Test Case: OpenCart UI + Admin + MySQL End-to-End Customer Registration Validation
  *
- * Tags: @master @end-to-end @regression @db
+ * Tags: @master @regression @db
  *
  * Steps:
  * 1) Register a new customer through the OpenCart storefront UI using unique generated data
@@ -25,7 +25,7 @@ interface CustomerDbRow {
     date_added: Date;
 }
 
-test('OpenCart customer registration UI, Admin, and MySQL validation @master @end-to-end @regression @db', async ({
+test('OpenCart customer registration UI, Admin, and MySQL validation @master @regression @db', async ({
     homePage,
     registrationPage,
     adminLoginPage,

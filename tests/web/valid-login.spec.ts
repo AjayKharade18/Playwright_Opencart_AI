@@ -13,7 +13,7 @@
 import { test, expect } from '../../fixtures/pageFixtures';
 import { Helper } from '../../utils/helper';
 
-test('Valid customer login test @master @sanity @regression', async ({
+test('Valid customer login test @master @sanity @regression @web', async ({
     homePage,
     loginPage,
     myAccountPage,

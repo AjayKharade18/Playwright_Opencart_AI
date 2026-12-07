@@ -1,7 +1,7 @@
 /**
  * Test Case: Product CRUD Workflow
  *
- * Tags: @master @end-to-end @regression @api
+ * Tags: @master @regression @api
  *
  * Steps:
  * 1) Create product using CREATE_PRODUCT and extract ID
@@ -28,7 +28,7 @@ interface ProductResponse {
 test.describe('End-to-End API CRUD Workflows', () => {
     const BASE_URL = process.env.API_BASE_URL || Routes.BASE_URL;
 
-    test('E2E - Product CRUD Workflow @master @end-to-end @regression @api', async ({ request }) => {
+    test('E2E - Product CRUD Workflow @master @regression @api', async ({ request }) => {
         const createPayload = RandomDataUtil.generateProductPayload();
         const updatePayload = RandomDataUtil.generateUpdatedProductPayload();
         let createdProductId = 0;

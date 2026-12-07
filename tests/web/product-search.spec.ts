@@ -12,7 +12,7 @@
 import { test, expect } from '../../fixtures/pageFixtures';
 import { Helper } from '../../utils/helper';
 
-test('Product search test @master @sanity @regression', async ({
+test('Product search test @master @sanity @regression @web', async ({
     homePage,
     searchResultsPage,
 }) => {

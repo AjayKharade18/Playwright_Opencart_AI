@@ -1,7 +1,7 @@
 /**
  * Test Case: End-to-End Shopping Flow
  *
- * Tags: @master @end-to-end @regression
+ * Tags: @master @e2e @regression
  *
  * Steps:
  * 1) Open the application
@@ -18,7 +18,7 @@ import { test, expect } from '../../fixtures/pageFixtures';
 import { RandomDataUtil } from '../../utils/dataGenerator';
 import { Helper } from '../../utils/helper';
 
-test('End-to-end shopping flow test @master @end-to-end @regression', async ({
+test('End-to-end shopping flow test @master @e2e @regression @web', async ({
     page,
     homePage,
     registrationPage,

@@ -13,7 +13,7 @@
 import { test, expect } from '../../fixtures/pageFixtures';
 import { RandomDataUtil } from '../../utils/dataGenerator';
 
-test('Invalid customer login test @master @regression', async ({
+test('Invalid customer login test @master @regression @web', async ({
     homePage,
     loginPage,
 }) => {
