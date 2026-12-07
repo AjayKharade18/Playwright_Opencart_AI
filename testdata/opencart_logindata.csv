@@ -1,0 +1,3 @@
+testName,email,password,expected
+Valid Login,ajay.qa.1796543982210@test.com,Test@1234,success
+Invalid Login,abcxyz@test.com,abcxyz,failure
