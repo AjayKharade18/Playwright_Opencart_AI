@@ -14,10 +14,10 @@ pipeline {
     choice(
       name: 'TEST_SUITE',
       choices: [
-        'test:master',
+        'test:e2e',
         'test:sanity',
         'test:regression',
-        'test:e2e',
+        'test:master',
         'test:api',
         'test:web',
         'test:datadriven'
