@@ -3,6 +3,7 @@ pipeline {
 
   tools {
     git 'Default'
+    nodejs 'nodejs'
   }
 
   options {
